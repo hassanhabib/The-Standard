@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="560" viewBox="0 0 880 560">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<rect x="20" y="20" width="840" height="520" rx="14" fill="none" stroke="#D97706" stroke-width="1.5" />
+<text x="34" y="38" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#78350F" text-anchor="start" dominant-baseline="central">Purpose</text>
+<rect x="40" y="60" width="380" height="200" rx="14" fill="none" stroke="#D97706" stroke-width="1.5" />
+<text x="54" y="78" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#78350F" text-anchor="start" dominant-baseline="central">Purpose</text>
+<rect x="470" y="300" width="370" height="200" rx="14" fill="none" stroke="#D97706" stroke-width="1.5" />
+<text x="484" y="318" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#78350F" text-anchor="start" dominant-baseline="central">Purpose</text>
+<polyline points="193,128 316.25,128 316.25,179" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<rect x="215.625" y="107" width="78" height="18" fill="#FFFFFF" opacity="0.9"/>
+<text x="254.625" y="116" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#475569" text-anchor="middle" dominant-baseline="central">Simulation</text>
+<polyline points="252.5,204.5 129.25,204.5 129.25,153.5" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<rect x="151.875" y="209.5" width="78" height="18" fill="#FFFFFF" opacity="0.9"/>
+<text x="190.875" y="218.5" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#475569" text-anchor="middle" dominant-baseline="central">Simulation</text>
+<polyline points="623,368 746.25,368 746.25,419" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<rect x="645.625" y="347" width="78" height="18" fill="#FFFFFF" opacity="0.9"/>
+<text x="684.625" y="356" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#475569" text-anchor="middle" dominant-baseline="central">Simulation</text>
+<polyline points="682.5,444.5 559.25,444.5 559.25,393.5" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<rect x="581.875" y="449.5" width="78" height="18" fill="#FFFFFF" opacity="0.9"/>
+<text x="620.875" y="458.5" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#475569" text-anchor="middle" dominant-baseline="central">Simulation</text>
+<polyline points="420,160 655,160 655,300" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<rect x="498.5" y="139" width="78" height="18" fill="#FFFFFF" opacity="0.9"/>
+<text x="537.5" y="148" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#475569" text-anchor="middle" dominant-baseline="central">Simulation</text>
+<polyline points="470,400 230,400 230,260" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<rect x="311" y="405" width="78" height="18" fill="#FFFFFF" opacity="0.9"/>
+<text x="350" y="414" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#475569" text-anchor="middle" dominant-baseline="central">Simulation</text>
+<rect x="65.5" y="102.5" width="127.5" height="51" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="129.25" y="128" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.75" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Model</text>
+<rect x="252.5" y="179" width="127.5" height="51" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="316.25" y="204.5" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.75" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Model</text>
+<rect x="495.5" y="342.5" width="127.5" height="51" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="559.25" y="368" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.75" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Model</text>
+<rect x="682.5" y="419" width="127.5" height="51" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="746.25" y="444.5" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.75" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Model</text>
+</svg>

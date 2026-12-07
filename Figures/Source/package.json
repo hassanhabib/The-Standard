@@ -1,0 +1,13 @@
+{
+  "name": "the-standard-figures",
+  "private": true,
+  "type": "module",
+  "description": "Sources for the figures of The Standard. Run: npm install && npm run build",
+  "scripts": {
+    "build": "node build.mjs figs1.mjs figs2.mjs && node shotall.cjs .."
+  },
+  "dependencies": {
+    "playwright": "^1.49.0",
+    "roughjs": "^4.6.6"
+  }
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="380" viewBox="0 0 800 380">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<polyline points="190,190 290,190" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="450,190 515,190 515,90 580,90" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="450,190 515,190 515,290 580,290" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<circle cx="110" cy="190" r="80" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.25"/>
+<text x="110" y="190" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1E3A8A" text-anchor="middle" dominant-baseline="central">Gatekeeper</text>
+<circle cx="370" cy="190" r="80" fill="#F0FDF4" stroke="#16A34A" stroke-width="2.25"/>
+<text x="370" y="180.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Orchestration</text><text x="370" y="199.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Microservice</text>
+<circle cx="660" cy="90" r="80" fill="#FEF2F2" stroke="#DC2626" stroke-width="2.25"/>
+<text x="660" y="80.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#7F1D1D" text-anchor="middle" dominant-baseline="central">Ambassador</text><text x="660" y="99.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#7F1D1D" text-anchor="middle" dominant-baseline="central">Microservice</text>
+<circle cx="660" cy="290" r="80" fill="#FEF2F2" stroke="#DC2626" stroke-width="2.25"/>
+<text x="660" y="280.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#7F1D1D" text-anchor="middle" dominant-baseline="central">Ambassador</text><text x="660" y="299.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#7F1D1D" text-anchor="middle" dominant-baseline="central">Microservice</text>
+</svg>

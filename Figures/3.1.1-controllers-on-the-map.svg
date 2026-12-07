@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<rect x="190" y="20" width="520" height="190" rx="14" fill="none" stroke="#94A3B8" stroke-width="1.5" />
+<text x="450" y="40" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#64748B" text-anchor="middle" dominant-baseline="central">Microservice</text>
+<polyline points="160,115 220,115" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="360,115 390,115" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="520,115 550,115" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="680,115 740,115" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<path d="M40,148.60000000000002 A1,1 0 0,1 22,115 A1,1 0 0,1 59.5,91 A1,1 0 0,1 109,84.6 A1,1 0 0,1 145,108.6 A1,1 0 0,1 133,148.60000000000002 Z" fill="#F8FAFC" stroke="#475569" stroke-width="2"/>
+<text x="85" y="115" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1E293B" text-anchor="middle" dominant-baseline="central">Consumers</text>
+<rect x="220" y="85" width="140" height="60" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2" />
+<text x="290" y="115" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1E3A8A" text-anchor="middle" dominant-baseline="central">Controllers</text>
+<rect x="390" y="85" width="130" height="60" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="455" y="115" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Services</text>
+<rect x="550" y="85" width="130" height="60" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="2" />
+<text x="615" y="115" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#7F1D1D" text-anchor="middle" dominant-baseline="central">Brokers</text>
+<path d="M770,148.60000000000002 A1,1 0 0,1 752,115 A1,1 0 0,1 789.5,91 A1,1 0 0,1 839,84.6 A1,1 0 0,1 875,108.6 A1,1 0 0,1 863,148.60000000000002 Z" fill="#F8FAFC" stroke="#475569" stroke-width="2"/>
+<text x="815" y="115" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1E293B" text-anchor="middle" dominant-baseline="central">Resources</text>
+</svg>

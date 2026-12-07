@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<polyline points="230,280 265,280 265,92 300,92" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="230,280 300,280" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="230,280 265,280 265,468 300,468" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="510,92 555,92 555,44 600,44" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="510,92 555,92 555,98 600,98" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="510,92 555,92 555,152 600,152" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="510,280 555,280 555,220 600,220" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="510,280 600,280" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="510,280 555,280 555,340 600,340" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="510,468 555,468 555,436 600,436" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="510,468 555,468 555,500 600,500" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<rect x="20" y="248" width="210" height="64" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="125" y="270.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Student Registration</text><text x="125" y="289.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Coordination Service</text>
+<rect x="300" y="60" width="210" height="64" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="405" y="82.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Guardian Orchestration</text><text x="405" y="101.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Service</text>
+<rect x="300" y="248" width="210" height="64" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="405" y="270.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Class Orchestration</text><text x="405" y="289.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Service</text>
+<rect x="300" y="436" width="210" height="64" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="405" y="458.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Student Orchestration</text><text x="405" y="477.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Service</text>
+<rect x="600" y="20" width="280" height="48" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="740" y="44" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Guardian Processing Service</text>
+<rect x="600" y="74" width="280" height="48" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="740" y="98" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Guardian Contact Processing Service</text>
+<rect x="600" y="128" width="280" height="48" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="740" y="152" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Student Guardian Processing Service</text>
+<rect x="600" y="196" width="280" height="48" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="740" y="220" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Class Processing Service</text>
+<rect x="600" y="256" width="280" height="48" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="740" y="280" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Student Class Processing Service</text>
+<rect x="600" y="316" width="280" height="48" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="740" y="331.875" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Teacher Class Notification</text><text x="740" y="348.125" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Processing Service</text>
+<rect x="600" y="412" width="280" height="48" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="740" y="436" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Student Processing Service</text>
+<rect x="600" y="476" width="280" height="48" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="740" y="491.875" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Student Library Card</text><text x="740" y="508.125" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Processing Service</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<polyline points="180,282 220,282 220,172 260,172" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="180,282 220,282 220,412 260,412" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="430,172 485,172 485,128 540,128" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="430,172 485,172 485,228 540,228" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="430,412 485,412 485,368 540,368" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="430,412 485,412 485,468 540,468" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<rect x="20" y="250" width="160" height="64" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="100" y="272.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Coordination</text><text x="100" y="291.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Service</text>
+<rect x="260" y="140" width="170" height="64" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="345" y="162.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Orchestration</text><text x="345" y="181.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Service</text>
+<rect x="260" y="380" width="170" height="64" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="345" y="402.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Orchestration</text><text x="345" y="421.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Service</text>
+<rect x="540" y="100" width="180" height="56" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="630" y="128" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Foundation Service</text>
+<rect x="540" y="200" width="180" height="56" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="630" y="228" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Foundation Service</text>
+<rect x="540" y="340" width="180" height="56" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="630" y="368" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Foundation Service</text>
+<rect x="540" y="440" width="180" height="56" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="630" y="468" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Foundation Service</text>
+<g transform="translate(20,45) rotate(0)"><polygon points="0,0 22,-27 22,-17 678,-17 678,-27 700,0 678,27 678,17 22,17 22,27" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" stroke-linejoin="round"/></g><g transform="rotate(0 370 45)"><text x="370" y="45" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#14532D" text-anchor="middle" dominant-baseline="central">The Flow</text></g>
+<g transform="translate(345,212) rotate(90)"><polygon points="0,0 18,-25 18,-15 142,-15 142,-25 160,0 142,25 142,15 18,15 18,25" fill="#FEF2F2" stroke="#DC2626" stroke-width="2" stroke-linejoin="round"/></g>
+<text x="395" y="292" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#7F1D1D" text-anchor="middle" dominant-baseline="central">No</text>
+<g transform="translate(630,160) rotate(90)"><polygon points="0,0 12,-17 12,-7 24,-7 24,-17 36,0 24,17 24,7 12,7 12,17" fill="#FEF2F2" stroke="#DC2626" stroke-width="2" stroke-linejoin="round"/></g>
+<g transform="translate(630,400) rotate(90)"><polygon points="0,0 12,-17 12,-7 24,-7 24,-17 36,0 24,17 24,7 12,7 12,17" fill="#FEF2F2" stroke="#DC2626" stroke-width="2" stroke-linejoin="round"/></g>
+<text x="670" y="178" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#7F1D1D" text-anchor="middle" dominant-baseline="central">No</text>
+<text x="670" y="418" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#7F1D1D" text-anchor="middle" dominant-baseline="central">No</text>
+</svg>

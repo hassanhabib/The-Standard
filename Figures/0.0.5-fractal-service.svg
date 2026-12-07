@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="560" viewBox="0 0 760 560">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<rect x="120" y="200" width="520" height="150" rx="14" fill="none" stroke="#16A34A" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="134" y="218" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#14532D" text-anchor="start" dominant-baseline="central">Service</text>
+<rect x="60" y="390" width="420" height="150" rx="14" fill="none" stroke="#2563EB" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="74" y="408" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1E3A8A" text-anchor="start" dominant-baseline="central">Validation</text>
+<polyline points="200,90 310,90" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="450,90 560,90" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="250,280 330,280" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="430,280 510,280" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="190,470 220,470" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="320,470 350,470" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="380,160 380,200" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="200,330 200,390" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<circle cx="130" cy="90" r="70" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.25"/>
+<text x="130" y="80.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1E3A8A" text-anchor="middle" dominant-baseline="central">Controller</text><text x="130" y="99.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1E3A8A" text-anchor="middle" dominant-baseline="central">(Exposure)</text>
+<circle cx="380" cy="90" r="70" fill="#F0FDF4" stroke="#16A34A" stroke-width="2.25"/>
+<text x="380" y="80.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Service</text><text x="380" y="99.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">(Purpose)</text>
+<circle cx="630" cy="90" r="70" fill="#FEF2F2" stroke="#DC2626" stroke-width="2.25"/>
+<text x="630" y="80.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#7F1D1D" text-anchor="middle" dominant-baseline="central">Broker</text><text x="630" y="99.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#7F1D1D" text-anchor="middle" dominant-baseline="central">(Dependency)</text>
+<circle cx="200" cy="280" r="50" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.25"/>
+<text x="200" y="280" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1E3A8A" text-anchor="middle" dominant-baseline="central">Validation</text>
+<circle cx="380" cy="280" r="50" fill="#F0FDF4" stroke="#16A34A" stroke-width="2.25"/>
+<text x="380" y="280" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Processing</text>
+<circle cx="560" cy="280" r="50" fill="#FEF2F2" stroke="#DC2626" stroke-width="2.25"/>
+<text x="560" y="280" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#7F1D1D" text-anchor="middle" dominant-baseline="central">Integration</text>
+<circle cx="140" cy="470" r="50" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.25"/>
+<text x="140" y="470" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1E3A8A" text-anchor="middle" dominant-baseline="central">Structural</text>
+<circle cx="270" cy="470" r="50" fill="#F0FDF4" stroke="#16A34A" stroke-width="2.25"/>
+<text x="270" y="470" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Logical</text>
+<circle cx="400" cy="470" r="50" fill="#FEF2F2" stroke="#DC2626" stroke-width="2.25"/>
+<text x="400" y="470" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#7F1D1D" text-anchor="middle" dominant-baseline="central">External</text>
+</svg>

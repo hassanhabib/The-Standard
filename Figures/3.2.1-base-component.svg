@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" viewBox="0 0 720 440">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<rect x="140" y="20" width="560" height="400" rx="14" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5" />
+<text x="420" y="40" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1E3A8A" text-anchor="middle" dominant-baseline="central">Base Component</text>
+<polyline points="180,100 270,100 270,230 360,230" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="180,220 270,220 270,230 360,230" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="180,340 270,340 270,230 360,230" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<rect x="20" y="70" width="160" height="60" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2" />
+<text x="100" y="100" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1E3A8A" text-anchor="middle" dominant-baseline="central">API</text>
+<rect x="20" y="190" width="160" height="60" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2" />
+<text x="100" y="220" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1E3A8A" text-anchor="middle" dominant-baseline="central">API</text>
+<rect x="20" y="310" width="160" height="60" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2" />
+<text x="100" y="340" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1E3A8A" text-anchor="middle" dominant-baseline="central">API</text>
+<rect x="360" y="140" width="230" height="180" rx="10" fill="#F8FAFC" stroke="#475569" stroke-width="2" />
+<text x="475" y="220.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1E293B" text-anchor="middle" dominant-baseline="central">Native or External</text><text x="475" y="239.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1E293B" text-anchor="middle" dominant-baseline="central">UI Component</text>
+</svg>

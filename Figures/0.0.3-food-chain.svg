@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="225" viewBox="0 0 880 225">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<polyline points="152,42 192,42" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="324,42 364,42" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="496,42 536,42" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="668,42 708,42" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<rect x="20" y="20" width="132" height="44" rx="10" fill="#F8FAFC" stroke="#475569" stroke-width="2" />
+<text x="86" y="42" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1E293B" text-anchor="middle" dominant-baseline="central">Snake</text>
+<rect x="20" y="84" width="42" height="120" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2" />
+<text x="41" y="144" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1E3A8A" text-anchor="middle" dominant-baseline="central">E</text>
+<rect x="65" y="84" width="42" height="120" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="86" y="144" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">P</text>
+<rect x="110" y="84" width="42" height="120" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="2" />
+<text x="131" y="144" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#7F1D1D" text-anchor="middle" dominant-baseline="central">D</text>
+<rect x="192" y="20" width="132" height="44" rx="10" fill="#F8FAFC" stroke="#475569" stroke-width="2" />
+<text x="258" y="42" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1E293B" text-anchor="middle" dominant-baseline="central">Frog</text>
+<rect x="192" y="84" width="42" height="120" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2" />
+<text x="213" y="144" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1E3A8A" text-anchor="middle" dominant-baseline="central">E</text>
+<rect x="237" y="84" width="42" height="120" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="258" y="144" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">P</text>
+<rect x="282" y="84" width="42" height="120" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="2" />
+<text x="303" y="144" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#7F1D1D" text-anchor="middle" dominant-baseline="central">D</text>
+<rect x="364" y="20" width="132" height="44" rx="10" fill="#F8FAFC" stroke="#475569" stroke-width="2" />
+<text x="430" y="42" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1E293B" text-anchor="middle" dominant-baseline="central">Grasshopper</text>
+<rect x="364" y="84" width="42" height="120" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2" />
+<text x="385" y="144" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1E3A8A" text-anchor="middle" dominant-baseline="central">E</text>
+<rect x="409" y="84" width="42" height="120" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="430" y="144" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">P</text>
+<rect x="454" y="84" width="42" height="120" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="2" />
+<text x="475" y="144" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#7F1D1D" text-anchor="middle" dominant-baseline="central">D</text>
+<rect x="536" y="20" width="132" height="44" rx="10" fill="#F8FAFC" stroke="#475569" stroke-width="2" />
+<text x="602" y="42" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1E293B" text-anchor="middle" dominant-baseline="central">Grass</text>
+<rect x="536" y="84" width="42" height="120" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2" />
+<text x="557" y="144" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1E3A8A" text-anchor="middle" dominant-baseline="central">E</text>
+<rect x="581" y="84" width="42" height="120" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="602" y="144" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">P</text>
+<rect x="626" y="84" width="42" height="120" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="2" />
+<text x="647" y="144" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#7F1D1D" text-anchor="middle" dominant-baseline="central">D</text>
+<rect x="708" y="20" width="132" height="44" rx="10" fill="#F8FAFC" stroke="#475569" stroke-width="2" />
+<text x="774" y="42" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1E293B" text-anchor="middle" dominant-baseline="central">Sun</text>
+<rect x="708" y="84" width="42" height="120" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2" />
+<text x="729" y="144" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1E3A8A" text-anchor="middle" dominant-baseline="central">E</text>
+<rect x="753" y="84" width="42" height="120" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="774" y="144" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">P</text>
+<rect x="798" y="84" width="42" height="120" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="2" />
+<text x="819" y="144" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#7F1D1D" text-anchor="middle" dominant-baseline="central">D</text>
+</svg>

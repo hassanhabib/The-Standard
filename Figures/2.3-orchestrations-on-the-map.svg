@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="290" viewBox="0 0 960 290">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<polyline points="370,48 400,48 400,145 430,145" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="370,145 430,145" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="370,242 400,242 400,145 430,145" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="600,145 630,145 630,48 660,48" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="600,145 660,145" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="600,145 630,145 630,242 660,242" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<rect x="20" y="20" width="130" height="250" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2" />
+<text x="85" y="135.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1E3A8A" text-anchor="middle" dominant-baseline="central">External</text><text x="85" y="154.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1E3A8A" text-anchor="middle" dominant-baseline="central">Consumers</text>
+<rect x="190" y="20" width="180" height="56" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="280" y="48" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Coordination Service</text>
+<rect x="190" y="117" width="180" height="56" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="280" y="145" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Aggregation Service</text>
+<rect x="190" y="214" width="180" height="56" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2" />
+<text x="280" y="242" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1E3A8A" text-anchor="middle" dominant-baseline="central">Exposers</text>
+<rect x="430" y="117" width="170" height="56" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="515" y="135.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Orchestration</text><text x="515" y="154.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Service</text>
+<rect x="660" y="20" width="150" height="56" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="735" y="39.875" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Foundation or</text><text x="735" y="56.125" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Processing Service</text>
+<rect x="660" y="117" width="150" height="56" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="735" y="136.875" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Foundation or</text><text x="735" y="153.125" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Processing Service</text>
+<rect x="660" y="214" width="150" height="56" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="735" y="233.875" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Foundation or</text><text x="735" y="250.125" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Processing Service</text>
+<rect x="850" y="20" width="90" height="250" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="2" />
+<text x="895" y="145" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#7F1D1D" text-anchor="middle" dominant-baseline="central">Brokers</text>
+</svg>

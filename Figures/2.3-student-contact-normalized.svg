@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="380" viewBox="0 0 900 380">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<polyline points="220,190 260,190 260,102 300,102" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="220,190 260,190 260,278 300,278" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="530,102 585,102 585,48 640,48" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="530,102 585,102 585,152 640,152" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="530,278 585,278 585,228 640,228" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="530,278 585,278 585,332 640,332" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<rect x="20" y="158" width="200" height="64" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="2" />
+<text x="120" y="180.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#78350F" text-anchor="middle" dominant-baseline="central">Student Contact</text><text x="120" y="199.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#78350F" text-anchor="middle" dominant-baseline="central">Coordination Service</text>
+<rect x="300" y="70" width="230" height="64" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="415" y="92.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Student Regular Contact</text><text x="415" y="111.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Orchestration Service</text>
+<rect x="300" y="246" width="230" height="64" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="2" />
+<text x="415" y="268.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#78350F" text-anchor="middle" dominant-baseline="central">Student Digital Contact</text><text x="415" y="287.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#78350F" text-anchor="middle" dominant-baseline="central">Orchestration Service</text>
+<rect x="640" y="20" width="220" height="56" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="750" y="48" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Address Service</text>
+<rect x="640" y="124" width="220" height="56" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="750" y="152" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Phone Service</text>
+<rect x="640" y="200" width="220" height="56" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="750" y="228" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Email Service</text>
+<rect x="640" y="304" width="220" height="56" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="2" />
+<text x="750" y="332" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#78350F" text-anchor="middle" dominant-baseline="central">Social Media Service</text>
+<text x="20" y="360" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#78350F" text-anchor="start" dominant-baseline="central">Highlighted: new services</text>
+</svg>

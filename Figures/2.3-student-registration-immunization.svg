@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="390" viewBox="0 0 620 390">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<polyline points="210,60 370,60" fill="none" stroke="#D97706" stroke-width="1.75" stroke-linejoin="round" stroke-dasharray="6 5"  marker-end="url(#ah)"/>
+<polyline points="250,255 310,255 310,168 370,168" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="250,255 370,255" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="250,255 310,255 310,342 370,342" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<path d="M74,93.60000000000001 A1,1 0 0,1 53.6,60 A1,1 0 0,1 96.1,36 A1,1 0 0,1 152.2,29.6 A1,1 0 0,1 193,53.6 A1,1 0 0,1 179.4,93.60000000000001 Z" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+<text x="125" y="60" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#78350F" text-anchor="middle" dominant-baseline="central">?</text>
+<rect x="370" y="32" width="230" height="56" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="2" />
+<text x="485" y="50.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#78350F" text-anchor="middle" dominant-baseline="central">Immunization</text><text x="485" y="69.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#78350F" text-anchor="middle" dominant-baseline="central">Processing Service</text>
+<rect x="20" y="223" width="230" height="64" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="135" y="245.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Student Registration</text><text x="135" y="264.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Orchestration Service</text>
+<rect x="370" y="140" width="230" height="56" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="485" y="158.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Student Processing</text><text x="485" y="177.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Service</text>
+<rect x="370" y="227" width="230" height="56" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="485" y="245.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Library Card</text><text x="485" y="264.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Processing Service</text>
+<rect x="370" y="314" width="230" height="56" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="485" y="332.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Book Processing</text><text x="485" y="351.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Service</text>
+</svg>
