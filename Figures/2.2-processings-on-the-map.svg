@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="220" viewBox="0 0 760 220">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<polyline points="160,110 210,110" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="360,110 410,110" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="560,110 600,110" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<path d="M40,143.60000000000002 A1,1 0 0,1 22,110 A1,1 0 0,1 59.5,86 A1,1 0 0,1 109,79.6 A1,1 0 0,1 145,103.6 A1,1 0 0,1 133,143.60000000000002 Z" fill="#F8FAFC" stroke="#475569" stroke-width="2"/>
+<text x="85" y="100.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1E293B" text-anchor="middle" dominant-baseline="central">Rest of</text><text x="85" y="119.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1E293B" text-anchor="middle" dominant-baseline="central">the App</text>
+<rect x="210" y="20" width="150" height="180" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="285" y="100.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Processing</text><text x="285" y="119.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Service</text>
+<rect x="410" y="20" width="150" height="180" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="485" y="100.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Foundation</text><text x="485" y="119.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Service</text>
+<path d="M630,143.60000000000002 A1,1 0 0,1 612,110 A1,1 0 0,1 649.5,86 A1,1 0 0,1 699,79.6 A1,1 0 0,1 735,103.6 A1,1 0 0,1 723,143.60000000000002 Z" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+<text x="675" y="110" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#7F1D1D" text-anchor="middle" dominant-baseline="central">Brokers</text>
+</svg>

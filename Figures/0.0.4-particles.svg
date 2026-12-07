@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="910" height="335" viewBox="0 0 910 335">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<circle cx="155" cy="155" r="135" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.25"/>
+<circle cx="77" cy="155" r="30" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.25"/>
+<text x="77" y="148.75" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#1E3A8A" text-anchor="middle" dominant-baseline="central">Angular</text><text x="77" y="161.25" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#1E3A8A" text-anchor="middle" dominant-baseline="central">Momentum</text>
+<circle cx="155" cy="155" r="30" fill="#F0FDF4" stroke="#16A34A" stroke-width="2.25"/>
+<text x="155" y="155" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Mass</text>
+<circle cx="233" cy="155" r="30" fill="#FEF2F2" stroke="#DC2626" stroke-width="2.25"/>
+<text x="233" y="155" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#7F1D1D" text-anchor="middle" dominant-baseline="central">Charge</text>
+<circle cx="455" cy="155" r="135" fill="#F0FDF4" stroke="#16A34A" stroke-width="2.25"/>
+<circle cx="377" cy="155" r="30" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.25"/>
+<text x="377" y="155" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#1E3A8A" text-anchor="middle" dominant-baseline="central">Down</text>
+<circle cx="455" cy="155" r="30" fill="#F0FDF4" stroke="#16A34A" stroke-width="2.25"/>
+<text x="455" y="155" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Up</text>
+<circle cx="533" cy="155" r="30" fill="#FEF2F2" stroke="#DC2626" stroke-width="2.25"/>
+<text x="533" y="155" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#7F1D1D" text-anchor="middle" dominant-baseline="central">Down</text>
+<circle cx="755" cy="155" r="135" fill="#FEF2F2" stroke="#DC2626" stroke-width="2.25"/>
+<circle cx="677" cy="155" r="30" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.25"/>
+<text x="677" y="155" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#1E3A8A" text-anchor="middle" dominant-baseline="central">Up</text>
+<circle cx="755" cy="155" r="30" fill="#F0FDF4" stroke="#16A34A" stroke-width="2.25"/>
+<text x="755" y="155" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Down</text>
+<circle cx="833" cy="155" r="30" fill="#FEF2F2" stroke="#DC2626" stroke-width="2.25"/>
+<text x="833" y="155" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#7F1D1D" text-anchor="middle" dominant-baseline="central">Up</text>
+<polyline points="125,155 107,155" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="185,155 203,155" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="425,155 407,155" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="485,155 503,155" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="290,155 320,155" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="725,155 707,155" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="785,155 803,155" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="590,155 620,155" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<text x="155" y="315" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1E3A8A" text-anchor="middle" dominant-baseline="central">Electron</text>
+<text x="455" y="315" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#14532D" text-anchor="middle" dominant-baseline="central">Neutron</text>
+<text x="755" y="315" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#7F1D1D" text-anchor="middle" dominant-baseline="central">Proton</text>
+</svg>

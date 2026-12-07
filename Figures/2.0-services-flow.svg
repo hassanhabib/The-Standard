@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1420" height="390" viewBox="0 0 1420 390">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<polyline points="140,270 170,270" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="310,270 335,270 335,200 360,200" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="310,270 335,270 335,340 360,340" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round" stroke-dasharray="6 5"  marker-end="url(#ah)"/>
+<polyline points="500,200 525,200 525,130 550,130" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="500,200 525,200 525,270 550,270" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round" stroke-dasharray="6 5"  marker-end="url(#ah)"/>
+<polyline points="690,130 715,130 715,60 740,60" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="690,130 715,130 715,200 740,200" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round" stroke-dasharray="6 5"  marker-end="url(#ah)"/>
+<polyline points="880,60 930,60" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="1070,60 1120,60" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="1240,60 1270,60" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<path d="M36,303.6 A1,1 0 0,1 20.4,270 A1,1 0 0,1 52.9,246 A1,1 0 0,1 95.8,239.6 A1,1 0 0,1 127,263.6 A1,1 0 0,1 116.6,303.6 Z" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+<text x="75" y="270" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1E3A8A" text-anchor="middle" dominant-baseline="central">Exposers</text>
+<rect x="170" y="240" width="140" height="60" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="240" y="260.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Management</text><text x="240" y="279.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Services</text>
+<rect x="360" y="170" width="140" height="60" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="430" y="190.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Coordination</text><text x="430" y="209.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Services</text>
+<rect x="360" y="310" width="140" height="60" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="430" y="330.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Other</text><text x="430" y="349.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Coordination</text>
+<rect x="550" y="100" width="140" height="60" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="620" y="120.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Orchestration</text><text x="620" y="139.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Services</text>
+<rect x="550" y="240" width="140" height="60" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="620" y="260.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Other</text><text x="620" y="279.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Orchestration</text>
+<rect x="740" y="30" width="140" height="60" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="810" y="50.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Processing</text><text x="810" y="69.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Services</text>
+<rect x="740" y="170" width="140" height="60" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="810" y="190.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Other</text><text x="810" y="209.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Processing</text>
+<rect x="930" y="30" width="140" height="60" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="1000" y="50.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Foundation</text><text x="1000" y="69.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Services</text>
+<rect x="1120" y="30" width="120" height="60" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="2" />
+<text x="1180" y="60" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#7F1D1D" text-anchor="middle" dominant-baseline="central">Brokers</text>
+<path d="M1296,93.60000000000001 A1,1 0 0,1 1280.4,60 A1,1 0 0,1 1312.9,36 A1,1 0 0,1 1355.8,29.6 A1,1 0 0,1 1387,53.6 A1,1 0 0,1 1376.6,93.60000000000001 Z" fill="#F8FAFC" stroke="#475569" stroke-width="2"/>
+<text x="1335" y="60" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1E293B" text-anchor="middle" dominant-baseline="central">Externals</text>
+</svg>

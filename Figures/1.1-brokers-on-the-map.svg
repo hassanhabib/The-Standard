@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="150" viewBox="0 0 760 150">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<polyline points="220,75 280,75" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="480,75 540,75" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<rect x="20" y="35" width="200" height="80" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="120" y="75" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Business Logic</text>
+<rect x="280" y="35" width="200" height="80" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="2" />
+<text x="380" y="75" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#7F1D1D" text-anchor="middle" dominant-baseline="central">Brokers</text>
+<path d="M580,117 A1,1 0 0,1 556,75 A1,1 0 0,1 606,45 A1,1 0 0,1 672,37 A1,1 0 0,1 720,67 A1,1 0 0,1 704,117 Z" fill="#F8FAFC" stroke="#475569" stroke-width="2"/>
+<text x="640" y="65.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1E293B" text-anchor="middle" dominant-baseline="central">External</text><text x="640" y="84.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1E293B" text-anchor="middle" dominant-baseline="central">Resources</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="260" viewBox="0 0 860 260">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<polyline points="760,52 700,52" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="530,52 470,52" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="300,52 260,52 260,120 220,120" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="220,140 260,140 260,208 300,208" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="470,208 530,208" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<polyline points="700,208 760,208" fill="none" stroke="#475569" stroke-width="1.75" stroke-linejoin="round"   marker-end="url(#ah)"/>
+<rect x="20" y="98" width="200" height="64" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="120" y="120.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Student Event</text><text x="120" y="139.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Orchestration Service</text>
+<rect x="300" y="20" width="170" height="64" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="385" y="42.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Student Event</text><text x="385" y="61.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Service</text>
+<rect x="530" y="20" width="170" height="64" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="2" />
+<text x="615" y="42.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#7F1D1D" text-anchor="middle" dominant-baseline="central">Student Queue</text><text x="615" y="61.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#7F1D1D" text-anchor="middle" dominant-baseline="central">Broker</text>
+<path d="M760,26 v52 a40,9 0 0,0 80,0 v-52" fill="#F8FAFC" stroke="#475569" stroke-width="2"/><ellipse cx="800" cy="26" rx="40" ry="9" fill="#F8FAFC" stroke="#475569" stroke-width="2"/>
+<text x="800" y="52" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1E293B" text-anchor="middle" dominant-baseline="central">Queue</text>
+<rect x="300" y="176" width="170" height="64" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+<text x="385" y="208" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14532D" text-anchor="middle" dominant-baseline="central">Student Service</text>
+<rect x="530" y="176" width="170" height="64" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="2" />
+<text x="615" y="198.625" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#7F1D1D" text-anchor="middle" dominant-baseline="central">Student Storage</text><text x="615" y="217.375" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#7F1D1D" text-anchor="middle" dominant-baseline="central">Broker</text>
+<path d="M760,182 v52 a40,9 0 0,0 80,0 v-52" fill="#F8FAFC" stroke="#475569" stroke-width="2"/><ellipse cx="800" cy="182" rx="40" ry="9" fill="#F8FAFC" stroke="#475569" stroke-width="2"/>
+<text x="800" y="208" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1E293B" text-anchor="middle" dominant-baseline="central">DB</text>
+</svg>
